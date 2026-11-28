@@ -1,6 +1,5 @@
 ---
-# Despliegue completo. Los roles que aún no existen están comentados:
-# descoméntalos según entren en main. Orden: base, BD, web, copias.
+# Despliegue completo. Orden: base, BD, web, copias.
 - name: Configuración base de todas las máquinas
   hosts: all
   become: true
